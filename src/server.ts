@@ -37,12 +37,35 @@ async function normalizeCatastrophicSsrResponse(response: Response): Promise<Res
   });
 }
 
+function applyNonCanonicalNoIndex(request: Request, response: Response): Response {
+  const hostHeader =
+    request.headers.get("x-forwarded-host") ??
+    request.headers.get("host") ??
+    new URL(request.url).hostname;
+  const hostname = hostHeader.split(",")[0].trim().split(":")[0].toLowerCase();
+  const isPreviewHost =
+    hostname.endsWith(".lovable.app") ||
+    hostname.endsWith(".lovableproject.com") ||
+    hostname.endsWith(".vercel.app");
+
+  if (!isPreviewHost) return response;
+
+  const headers = new Headers(response.headers);
+  headers.set("X-Robots-Tag", "noindex, nofollow");
+  return new Response(response.body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers,
+  });
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
-      return await normalizeCatastrophicSsrResponse(response);
+      const normalized = await normalizeCatastrophicSsrResponse(response);
+      return applyNonCanonicalNoIndex(request, normalized);
     } catch (error) {
       console.error(error);
       return new Response(renderErrorPage(), {

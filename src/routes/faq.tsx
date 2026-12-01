@@ -3,7 +3,7 @@ import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { PageLayout } from "@/components/PageLayout";
 
-const BASE_URL = "https://marcontti-urban-canvas.lovable.app";
+const BASE_URL = "https://mtmobilidade.com.br";
 
 const FAQS = [
   {

@@ -18,7 +18,7 @@ import { CookieConsent } from "../components/CookieConsent";
 import { captureAttribution } from "../lib/attribution";
 import { useModelsRealtime } from "../hooks/useModelsRealtime";
 
-const PUBLIC_ORIGIN = "https://marcontti-urban-canvas.lovable.app";
+const PUBLIC_ORIGIN = "https://mtmobilidade.com.br";
 
 /** Slim top progress bar that reflects vertical scroll position. */
 function ScrollProgress() {

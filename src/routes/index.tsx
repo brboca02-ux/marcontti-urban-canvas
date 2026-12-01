@@ -56,7 +56,7 @@ import klugHeroPoster from "@/assets/videos/klug-hero-poster.jpg.asset.json";
 import mtHeroScooters from "@/assets/mt-hero-scooters.jpg.asset.json";
 
 
-const BASE_URL = "https://marcontti-urban-canvas.lovable.app";
+const BASE_URL = "https://mtmobilidade.com.br";
 const FINANCE_MSG =
   "Olá, MT Mobilidade! Quero simular um financiamento e conhecer as condições para as motos elétricas. Podem me ajudar?";
 

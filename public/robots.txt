@@ -5,4 +5,4 @@ Disallow: /leads
 Disallow: /auth
 Disallow: /api/
 
-Sitemap: https://marcontti-urban-canvas.lovable.app/sitemap.xml
+Sitemap: https://mtmobilidade.com.br/sitemap.xml

@@ -3,7 +3,7 @@ import { LocalLanding, localLandingScripts, type Faq } from "@/components/LocalL
 import { SectionCard } from "@/components/PageLayout";
 import { isSemiNovaModel, isTricicloModel } from "@/lib/models";
 
-const BASE_URL = "https://marcontti-urban-canvas.lovable.app";
+const BASE_URL = "https://mtmobilidade.com.br";
 const PATH = "/scooters-eletricas-joinville";
 
 const FAQ: Faq[] = [

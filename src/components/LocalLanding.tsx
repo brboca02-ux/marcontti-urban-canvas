@@ -232,7 +232,7 @@ export function localLandingScripts({
   path,
   name,
   faq,
-  baseUrl = "https://marcontti-urban-canvas.lovable.app",
+  baseUrl = "https://mtmobilidade.com.br",
 }: {
   path: string;
   name: string;

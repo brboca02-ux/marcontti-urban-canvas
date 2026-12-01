@@ -6,7 +6,7 @@ import { ContatoForm } from "@/components/ContatoForm";
 import { StoreLocator } from "@/components/StoreLocator";
 import { buildWhatsAppFallbackUrl, openWhatsAppWithFallback } from "@/lib/models";
 
-const BASE_URL = "https://marcontti-urban-canvas.lovable.app";
+const BASE_URL = "https://mtmobilidade.com.br";
 const FINANCE_MSG =
   "Olá, MT Mobilidade! Quero simular um financiamento e conhecer as condições. Podem me ajudar?";
 
