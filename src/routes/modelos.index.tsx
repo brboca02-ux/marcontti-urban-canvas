@@ -99,15 +99,6 @@ const CATEGORY_TABS = [
 
 const VALID_MARCAS = ["mt"] as const;
 
-function isSemiNova(m: Model): boolean {
-  const condition = (m as unknown as { condition?: string }).condition;
-  return (
-    condition === "semi_nova" ||
-    m.slug.startsWith("semi-nova") ||
-    /semi\s*nova/i.test(m.tag ?? "")
-  );
-}
-
 const PRICE_RANGES = [
   { id: "all", label: "Todos os preços", min: 0, max: Infinity },
   { id: "u8", label: "Até R$ 8.000", min: 0, max: 8000 },
@@ -146,15 +137,16 @@ function CatalogPage() {
     const range = PRICE_RANGES.find((r) => r.id === priceId)!;
     let list = models.filter((m) => {
       let catOk = true;
-      if (activeKey === "triciclo") catOk = isTriciclo(m) && !isSemiNova(m);
+      if (activeKey === "triciclo") catOk = isTriciclo(m);
       else if (activeKey === "scooter") catOk = /scooter/i.test(m.tag) && !isTriciclo(m);
       else if (activeKey === "moto") catOk = /moto/i.test(m.tag) && !isTriciclo(m);
       else if (activeKey === "mt") {
-        catOk = !isSemiNova(m);
+        catOk = true;
       } else if (activeKey === "todos" || !activeKey) {
-        catOk = !isSemiNova(m);
+        catOk = true;
       }
-      const priceOk = m.priceNumber >= range.min && m.priceNumber <= range.max;
+      const priceOk =
+        priceId === "all" || (m.priceNumber >= range.min && m.priceNumber <= range.max);
       return catOk && priceOk;
     });
     if (sort === "price-asc") list = [...list].sort((a, b) => a.priceNumber - b.priceNumber);
