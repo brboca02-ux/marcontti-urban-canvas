@@ -1391,7 +1391,7 @@ function ContactRow({
 }: {
   icon: React.ComponentType<{ size?: number; className?: string }>;
   label: string;
-  value: string;
+  value: React.ReactNode;
   href?: string;
   external?: boolean;
   highlight?: boolean;

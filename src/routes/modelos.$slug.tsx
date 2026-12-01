@@ -175,7 +175,7 @@ export const Route = createFileRoute("/modelos/$slug")({
         <h1 className="font-display font-black uppercase text-2xl tracking-tight mb-3">
           Algo deu errado
         </h1>
-        <p className="text-white/60 mb-6 text-sm">{error.message}</p>
+        <p className="text-white/60 mb-6 text-sm">{error instanceof Error ? error.message : String(error)}</p>
         <button
           onClick={reset}
           className="inline-flex items-center gap-2 bg-primary text-primary-foreground font-display font-black uppercase tracking-widest text-xs px-5 py-3 rounded-full"
