@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.5"
+    PostgrestVersion: "14.17"
   }
   public: {
     Tables: {
@@ -25,6 +25,7 @@ export type Database = {
           source: string | null
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           event_name: string
@@ -60,6 +61,7 @@ export type Database = {
           thumbnail_url: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           caption?: string
           created_at?: string
@@ -125,6 +127,7 @@ export type Database = {
           utm_source: string | null
           utm_term: string | null
         }
+        ComputedFields: never
         Insert: {
           address_city?: string | null
           address_complement?: string | null
@@ -206,12 +209,12 @@ export type Database = {
       models: {
         Row: {
           brand: string
-          colors: Json
+          colors: NonNullable<Json>
           condition: Database["public"]["Enums"]["model_condition"]
           created_at: string
           description: string
-          features: Json
-          gallery: Json
+          features: NonNullable<Json>
+          gallery: NonNullable<Json>
           id: string
           installment_months: number
           installment_note: string
@@ -225,19 +228,20 @@ export type Database = {
           short_description: string
           slug: string
           sort_order: number
-          specs: Json
+          specs: NonNullable<Json>
           speed: string
           tag: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           brand?: string
-          colors?: Json
+          colors?: NonNullable<Json>
           condition?: Database["public"]["Enums"]["model_condition"]
           created_at?: string
           description?: string
-          features?: Json
-          gallery?: Json
+          features?: NonNullable<Json>
+          gallery?: NonNullable<Json>
           id?: string
           installment_months?: number
           installment_note?: string
@@ -251,19 +255,19 @@ export type Database = {
           short_description?: string
           slug: string
           sort_order?: number
-          specs?: Json
+          specs?: NonNullable<Json>
           speed?: string
           tag?: string
           updated_at?: string
         }
         Update: {
           brand?: string
-          colors?: Json
+          colors?: NonNullable<Json>
           condition?: Database["public"]["Enums"]["model_condition"]
           created_at?: string
           description?: string
-          features?: Json
-          gallery?: Json
+          features?: NonNullable<Json>
+          gallery?: NonNullable<Json>
           id?: string
           installment_months?: number
           installment_note?: string
@@ -277,7 +281,7 @@ export type Database = {
           short_description?: string
           slug?: string
           sort_order?: number
-          specs?: Json
+          specs?: NonNullable<Json>
           speed?: string
           tag?: string
           updated_at?: string
@@ -291,6 +295,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
