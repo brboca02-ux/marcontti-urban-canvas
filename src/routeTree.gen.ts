@@ -9,46 +9,84 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as TriciclosEletricosJoinvilleRouteImport } from './routes/triciclos-eletricos-joinville'
-import { Route as SobreRouteImport } from './routes/sobre'
-import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as ScootersEletricasJoinvilleRouteImport } from './routes/scooters-eletricas-joinville'
-import { Route as PrivacidadeRouteImport } from './routes/privacidade'
-import { Route as MotosEletricasJoinvilleRouteImport } from './routes/motos-eletricas-joinville'
-import { Route as MotinhaEletricaSemCnhRouteImport } from './routes/motinha-eletrica-sem-cnh'
-import { Route as GarantiaRouteImport } from './routes/garantia'
-import { Route as FinanciamentoRouteImport } from './routes/financiamento'
-import { Route as FaqRouteImport } from './routes/faq'
-import { Route as ContatoRouteImport } from './routes/contato'
-import { Route as CompararRouteImport } from './routes/comparar'
-import { Route as AuthRouteImport } from './routes/auth'
-import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as ModelosIndexRouteImport } from './routes/modelos.index'
-import { Route as ModelosYamahaRouteImport } from './routes/modelos.yamaha'
-import { Route as ModelosSuduRouteImport } from './routes/modelos.sudu'
-import { Route as ModelosSlugRouteImport } from './routes/modelos.$slug'
-import { Route as ApiRemoveBgRouteImport } from './routes/api/remove-bg'
-import { Route as AuthenticatedLeadsRouteImport } from './routes/_authenticated/leads'
-import { Route as AuthenticatedInstagramRouteImport } from './routes/_authenticated/instagram'
-import { Route as AuthenticatedAnalyticsRouteImport } from './routes/_authenticated/analytics'
+import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
+import { Route as AuthRouteImport } from './routes/auth'
+import { Route as CompararRouteImport } from './routes/comparar'
+import { Route as ContatoRouteImport } from './routes/contato'
+import { Route as FaqRouteImport } from './routes/faq'
+import { Route as FinanciamentoRouteImport } from './routes/financiamento'
+import { Route as GarantiaRouteImport } from './routes/garantia'
+import { Route as MotinhaEletricaSemCnhRouteImport } from './routes/motinha-eletrica-sem-cnh'
+import { Route as MotosEletricasJoinvilleRouteImport } from './routes/motos-eletricas-joinville'
+import { Route as PrivacidadeRouteImport } from './routes/privacidade'
+import { Route as ScootersEletricasJoinvilleRouteImport } from './routes/scooters-eletricas-joinville'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as SobreRouteImport } from './routes/sobre'
+import { Route as TriciclosEletricosJoinvilleRouteImport } from './routes/triciclos-eletricos-joinville'
 import { Route as AuthenticatedAdminRouteImport } from './routes/_authenticated/admin'
+import { Route as AuthenticatedAnalyticsRouteImport } from './routes/_authenticated/analytics'
+import { Route as AuthenticatedInstagramRouteImport } from './routes/_authenticated/instagram'
+import { Route as AuthenticatedLeadsRouteImport } from './routes/_authenticated/leads'
+import { Route as ApiRemoveBgRouteImport } from './routes/api/remove-bg'
+import { Route as ModelosIndexRouteImport } from './routes/modelos.index'
+import { Route as ModelosSlugRouteImport } from './routes/modelos.$slug'
+import { Route as ModelosSuduRouteImport } from './routes/modelos.sudu'
+import { Route as ModelosYamahaRouteImport } from './routes/modelos.yamaha'
 import { Route as ApiPublicModelImagesSplatRouteImport } from './routes/api/public/model-images/$'
 
-const TriciclosEletricosJoinvilleRoute =
-  TriciclosEletricosJoinvilleRouteImport.update({
-    id: '/triciclos-eletricos-joinville',
-    path: '/triciclos-eletricos-joinville',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const SobreRoute = SobreRouteImport.update({
-  id: '/sobre',
-  path: '/sobre',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
-  id: '/sitemap.xml',
-  path: '/sitemap.xml',
+const AuthenticatedRouteRoute = AuthenticatedRouteRouteImport.update({
+  id: '/_authenticated',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompararRoute = CompararRouteImport.update({
+  id: '/comparar',
+  path: '/comparar',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContatoRoute = ContatoRouteImport.update({
+  id: '/contato',
+  path: '/contato',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FinanciamentoRoute = FinanciamentoRouteImport.update({
+  id: '/financiamento',
+  path: '/financiamento',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GarantiaRoute = GarantiaRouteImport.update({
+  id: '/garantia',
+  path: '/garantia',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MotinhaEletricaSemCnhRoute = MotinhaEletricaSemCnhRouteImport.update({
+  id: '/motinha-eletrica-sem-cnh',
+  path: '/motinha-eletrica-sem-cnh',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MotosEletricasJoinvilleRoute = MotosEletricasJoinvilleRouteImport.update({
+  id: '/motos-eletricas-joinville',
+  path: '/motos-eletricas-joinville',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacidadeRoute = PrivacidadeRouteImport.update({
+  id: '/privacidade',
+  path: '/privacidade',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ScootersEletricasJoinvilleRoute =
@@ -57,93 +95,25 @@ const ScootersEletricasJoinvilleRoute =
     path: '/scooters-eletricas-joinville',
     getParentRoute: () => rootRouteImport,
   } as any)
-const PrivacidadeRoute = PrivacidadeRouteImport.update({
-  id: '/privacidade',
-  path: '/privacidade',
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
-const MotosEletricasJoinvilleRoute = MotosEletricasJoinvilleRouteImport.update({
-  id: '/motos-eletricas-joinville',
-  path: '/motos-eletricas-joinville',
+const SobreRoute = SobreRouteImport.update({
+  id: '/sobre',
+  path: '/sobre',
   getParentRoute: () => rootRouteImport,
 } as any)
-const MotinhaEletricaSemCnhRoute = MotinhaEletricaSemCnhRouteImport.update({
-  id: '/motinha-eletrica-sem-cnh',
-  path: '/motinha-eletrica-sem-cnh',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const GarantiaRoute = GarantiaRouteImport.update({
-  id: '/garantia',
-  path: '/garantia',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FinanciamentoRoute = FinanciamentoRouteImport.update({
-  id: '/financiamento',
-  path: '/financiamento',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FaqRoute = FaqRouteImport.update({
-  id: '/faq',
-  path: '/faq',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ContatoRoute = ContatoRouteImport.update({
-  id: '/contato',
-  path: '/contato',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CompararRoute = CompararRouteImport.update({
-  id: '/comparar',
-  path: '/comparar',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthRoute = AuthRouteImport.update({
-  id: '/auth',
-  path: '/auth',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthenticatedRouteRoute = AuthenticatedRouteRouteImport.update({
-  id: '/_authenticated',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ModelosIndexRoute = ModelosIndexRouteImport.update({
-  id: '/modelos/',
-  path: '/modelos/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ModelosYamahaRoute = ModelosYamahaRouteImport.update({
-  id: '/modelos/yamaha',
-  path: '/modelos/yamaha',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ModelosSuduRoute = ModelosSuduRouteImport.update({
-  id: '/modelos/sudu',
-  path: '/modelos/sudu',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ModelosSlugRoute = ModelosSlugRouteImport.update({
-  id: '/modelos/$slug',
-  path: '/modelos/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiRemoveBgRoute = ApiRemoveBgRouteImport.update({
-  id: '/api/remove-bg',
-  path: '/api/remove-bg',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthenticatedLeadsRoute = AuthenticatedLeadsRouteImport.update({
-  id: '/leads',
-  path: '/leads',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedInstagramRoute = AuthenticatedInstagramRouteImport.update({
-  id: '/instagram',
-  path: '/instagram',
+const TriciclosEletricosJoinvilleRoute =
+  TriciclosEletricosJoinvilleRouteImport.update({
+    id: '/triciclos-eletricos-joinville',
+    path: '/triciclos-eletricos-joinville',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AuthenticatedAdminRoute = AuthenticatedAdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
 const AuthenticatedAnalyticsRoute = AuthenticatedAnalyticsRouteImport.update({
@@ -151,10 +121,40 @@ const AuthenticatedAnalyticsRoute = AuthenticatedAnalyticsRouteImport.update({
   path: '/analytics',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
-const AuthenticatedAdminRoute = AuthenticatedAdminRouteImport.update({
-  id: '/admin',
-  path: '/admin',
+const AuthenticatedInstagramRoute = AuthenticatedInstagramRouteImport.update({
+  id: '/instagram',
+  path: '/instagram',
   getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedLeadsRoute = AuthenticatedLeadsRouteImport.update({
+  id: '/leads',
+  path: '/leads',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const ApiRemoveBgRoute = ApiRemoveBgRouteImport.update({
+  id: '/api/remove-bg',
+  path: '/api/remove-bg',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ModelosIndexRoute = ModelosIndexRouteImport.update({
+  id: '/modelos/',
+  path: '/modelos/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ModelosSlugRoute = ModelosSlugRouteImport.update({
+  id: '/modelos/$slug',
+  path: '/modelos/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ModelosSuduRoute = ModelosSuduRouteImport.update({
+  id: '/modelos/sudu',
+  path: '/modelos/sudu',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ModelosYamahaRoute = ModelosYamahaRouteImport.update({
+  id: '/modelos/yamaha',
+  path: '/modelos/yamaha',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const ApiPublicModelImagesSplatRoute =
   ApiPublicModelImagesSplatRouteImport.update({
@@ -351,95 +351,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/triciclos-eletricos-joinville': {
-      id: '/triciclos-eletricos-joinville'
-      path: '/triciclos-eletricos-joinville'
-      fullPath: '/triciclos-eletricos-joinville'
-      preLoaderRoute: typeof TriciclosEletricosJoinvilleRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sobre': {
-      id: '/sobre'
-      path: '/sobre'
-      fullPath: '/sobre'
-      preLoaderRoute: typeof SobreRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sitemap.xml': {
-      id: '/sitemap.xml'
-      path: '/sitemap.xml'
-      fullPath: '/sitemap.xml'
-      preLoaderRoute: typeof SitemapDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/scooters-eletricas-joinville': {
-      id: '/scooters-eletricas-joinville'
-      path: '/scooters-eletricas-joinville'
-      fullPath: '/scooters-eletricas-joinville'
-      preLoaderRoute: typeof ScootersEletricasJoinvilleRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/privacidade': {
-      id: '/privacidade'
-      path: '/privacidade'
-      fullPath: '/privacidade'
-      preLoaderRoute: typeof PrivacidadeRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/motos-eletricas-joinville': {
-      id: '/motos-eletricas-joinville'
-      path: '/motos-eletricas-joinville'
-      fullPath: '/motos-eletricas-joinville'
-      preLoaderRoute: typeof MotosEletricasJoinvilleRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/motinha-eletrica-sem-cnh': {
-      id: '/motinha-eletrica-sem-cnh'
-      path: '/motinha-eletrica-sem-cnh'
-      fullPath: '/motinha-eletrica-sem-cnh'
-      preLoaderRoute: typeof MotinhaEletricaSemCnhRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/garantia': {
-      id: '/garantia'
-      path: '/garantia'
-      fullPath: '/garantia'
-      preLoaderRoute: typeof GarantiaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/financiamento': {
-      id: '/financiamento'
-      path: '/financiamento'
-      fullPath: '/financiamento'
-      preLoaderRoute: typeof FinanciamentoRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/faq': {
-      id: '/faq'
-      path: '/faq'
-      fullPath: '/faq'
-      preLoaderRoute: typeof FaqRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/contato': {
-      id: '/contato'
-      path: '/contato'
-      fullPath: '/contato'
-      preLoaderRoute: typeof ContatoRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/comparar': {
-      id: '/comparar'
-      path: '/comparar'
-      fullPath: '/comparar'
-      preLoaderRoute: typeof CompararRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/auth': {
-      id: '/auth'
-      path: '/auth'
-      fullPath: '/auth'
-      preLoaderRoute: typeof AuthRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/_authenticated': {
@@ -449,60 +365,102 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedRouteRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/modelos/': {
-      id: '/modelos/'
-      path: '/modelos'
-      fullPath: '/modelos/'
-      preLoaderRoute: typeof ModelosIndexRouteImport
+    '/comparar': {
+      id: '/comparar'
+      path: '/comparar'
+      fullPath: '/comparar'
+      preLoaderRoute: typeof CompararRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/modelos/yamaha': {
-      id: '/modelos/yamaha'
-      path: '/modelos/yamaha'
-      fullPath: '/modelos/yamaha'
-      preLoaderRoute: typeof ModelosYamahaRouteImport
+    '/contato': {
+      id: '/contato'
+      path: '/contato'
+      fullPath: '/contato'
+      preLoaderRoute: typeof ContatoRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/modelos/sudu': {
-      id: '/modelos/sudu'
-      path: '/modelos/sudu'
-      fullPath: '/modelos/sudu'
-      preLoaderRoute: typeof ModelosSuduRouteImport
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/modelos/$slug': {
-      id: '/modelos/$slug'
-      path: '/modelos/$slug'
-      fullPath: '/modelos/$slug'
-      preLoaderRoute: typeof ModelosSlugRouteImport
+    '/financiamento': {
+      id: '/financiamento'
+      path: '/financiamento'
+      fullPath: '/financiamento'
+      preLoaderRoute: typeof FinanciamentoRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/remove-bg': {
-      id: '/api/remove-bg'
-      path: '/api/remove-bg'
-      fullPath: '/api/remove-bg'
-      preLoaderRoute: typeof ApiRemoveBgRouteImport
+    '/garantia': {
+      id: '/garantia'
+      path: '/garantia'
+      fullPath: '/garantia'
+      preLoaderRoute: typeof GarantiaRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/_authenticated/leads': {
-      id: '/_authenticated/leads'
-      path: '/leads'
-      fullPath: '/leads'
-      preLoaderRoute: typeof AuthenticatedLeadsRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
+    '/motinha-eletrica-sem-cnh': {
+      id: '/motinha-eletrica-sem-cnh'
+      path: '/motinha-eletrica-sem-cnh'
+      fullPath: '/motinha-eletrica-sem-cnh'
+      preLoaderRoute: typeof MotinhaEletricaSemCnhRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/_authenticated/instagram': {
-      id: '/_authenticated/instagram'
-      path: '/instagram'
-      fullPath: '/instagram'
-      preLoaderRoute: typeof AuthenticatedInstagramRouteImport
+    '/motos-eletricas-joinville': {
+      id: '/motos-eletricas-joinville'
+      path: '/motos-eletricas-joinville'
+      fullPath: '/motos-eletricas-joinville'
+      preLoaderRoute: typeof MotosEletricasJoinvilleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacidade': {
+      id: '/privacidade'
+      path: '/privacidade'
+      fullPath: '/privacidade'
+      preLoaderRoute: typeof PrivacidadeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/scooters-eletricas-joinville': {
+      id: '/scooters-eletricas-joinville'
+      path: '/scooters-eletricas-joinville'
+      fullPath: '/scooters-eletricas-joinville'
+      preLoaderRoute: typeof ScootersEletricasJoinvilleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sobre': {
+      id: '/sobre'
+      path: '/sobre'
+      fullPath: '/sobre'
+      preLoaderRoute: typeof SobreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/triciclos-eletricos-joinville': {
+      id: '/triciclos-eletricos-joinville'
+      path: '/triciclos-eletricos-joinville'
+      fullPath: '/triciclos-eletricos-joinville'
+      preLoaderRoute: typeof TriciclosEletricosJoinvilleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_authenticated/admin': {
+      id: '/_authenticated/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AuthenticatedAdminRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
     '/_authenticated/analytics': {
@@ -512,12 +470,54 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedAnalyticsRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/admin': {
-      id: '/_authenticated/admin'
-      path: '/admin'
-      fullPath: '/admin'
-      preLoaderRoute: typeof AuthenticatedAdminRouteImport
+    '/_authenticated/instagram': {
+      id: '/_authenticated/instagram'
+      path: '/instagram'
+      fullPath: '/instagram'
+      preLoaderRoute: typeof AuthenticatedInstagramRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/leads': {
+      id: '/_authenticated/leads'
+      path: '/leads'
+      fullPath: '/leads'
+      preLoaderRoute: typeof AuthenticatedLeadsRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/api/remove-bg': {
+      id: '/api/remove-bg'
+      path: '/api/remove-bg'
+      fullPath: '/api/remove-bg'
+      preLoaderRoute: typeof ApiRemoveBgRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modelos/': {
+      id: '/modelos/'
+      path: '/modelos'
+      fullPath: '/modelos/'
+      preLoaderRoute: typeof ModelosIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modelos/$slug': {
+      id: '/modelos/$slug'
+      path: '/modelos/$slug'
+      fullPath: '/modelos/$slug'
+      preLoaderRoute: typeof ModelosSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modelos/sudu': {
+      id: '/modelos/sudu'
+      path: '/modelos/sudu'
+      fullPath: '/modelos/sudu'
+      preLoaderRoute: typeof ModelosSuduRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modelos/yamaha': {
+      id: '/modelos/yamaha'
+      path: '/modelos/yamaha'
+      fullPath: '/modelos/yamaha'
+      preLoaderRoute: typeof ModelosYamahaRouteImport
+      parentRoute: typeof rootRouteImport
     }
     '/api/public/model-images/$': {
       id: '/api/public/model-images/$'
