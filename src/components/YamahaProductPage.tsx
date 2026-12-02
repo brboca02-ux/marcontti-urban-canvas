@@ -444,14 +444,12 @@ export function YamahaProductPage({
                           width: tenereNobgOptimized.w,
                           height: tenereNobgOptimized.h,
                         })}
-                        className="relative z-10 w-full h-full max-w-[900px] max-h-[330px] sm:max-h-[510px] lg:max-h-[690px] object-contain object-center rounded-2xl animate-slide-in-right drop-shadow-[0_30px_50px_rgba(0,0,0,0.75)]"
+                        className="relative z-10 w-full h-full max-w-[900px] max-h-[330px] sm:max-h-[510px] lg:max-h-[690px] object-contain object-center animate-slide-in-right"
                         style={{
-                          filter:
-                            "drop-shadow(-30px 0 40px rgba(255,107,26,0.25)) drop-shadow(0 20px 30px rgba(0,0,0,0.6))",
                           WebkitMaskImage:
-                            "radial-gradient(ellipse 92% 92% at 50% 50%, black 72%, transparent 100%)",
+                            "radial-gradient(ellipse 76% 80% at 50% 50%, black 48%, rgba(0,0,0,0.8) 65%, rgba(0,0,0,0.3) 82%, transparent 100%)",
                           maskImage:
-                            "radial-gradient(ellipse 92% 92% at 50% 50%, black 72%, transparent 100%)",
+                            "radial-gradient(ellipse 76% 80% at 50% 50%, black 48%, rgba(0,0,0,0.8) 65%, rgba(0,0,0,0.3) 82%, transparent 100%)",
                         }}
                       />
                     ) : null}
