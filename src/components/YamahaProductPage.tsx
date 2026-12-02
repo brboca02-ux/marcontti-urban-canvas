@@ -273,7 +273,7 @@ export function YamahaProductPage({
                   />
 
                   {/* LADO ESQUERDO */}
-                  <div className="relative animate-fade-in order-2 lg:order-1 text-center lg:text-left">
+                  <div className="relative z-20 animate-fade-in order-2 lg:order-1 text-center lg:text-left">
                     <div className="inline-flex items-center gap-2 text-[10px] sm:text-[11px] uppercase tracking-[0.4em] font-display font-black text-primary border border-primary/30 bg-primary/5 px-3 py-1.5 rounded-full">
                       <span className="w-1.5 h-1.5 rounded-full bg-primary" />
                       {categoryLabel}
@@ -349,7 +349,7 @@ export function YamahaProductPage({
                   </div>
 
                   {/* LADO DIREITO — imagem da moto */}
-                  <div className="relative order-1 lg:order-2 w-full aspect-[4/3] max-h-[340px] sm:max-h-[520px] lg:max-h-[700px] mx-auto grid place-items-center">
+                  <div className="relative order-1 lg:order-2 w-full aspect-[4/3] max-h-[340px] sm:max-h-[520px] lg:max-h-[700px] mx-auto grid place-items-center overflow-hidden rounded-2xl">
                     {/* Glow primário denso atrás da moto */}
                     <div
                       aria-hidden
@@ -444,10 +444,14 @@ export function YamahaProductPage({
                           width: tenereNobgOptimized.w,
                           height: tenereNobgOptimized.h,
                         })}
-                        className="relative z-10 w-full h-full max-w-[900px] max-h-[330px] sm:max-h-[510px] lg:max-h-[690px] object-contain object-center scale-110 sm:scale-115 lg:scale-120 animate-slide-in-right drop-shadow-[0_30px_50px_rgba(0,0,0,0.75)]"
+                        className="relative z-10 w-full h-full max-w-[900px] max-h-[330px] sm:max-h-[510px] lg:max-h-[690px] object-contain object-center rounded-2xl animate-slide-in-right drop-shadow-[0_30px_50px_rgba(0,0,0,0.75)]"
                         style={{
                           filter:
                             "drop-shadow(-30px 0 40px rgba(255,107,26,0.25)) drop-shadow(0 20px 30px rgba(0,0,0,0.6))",
+                          WebkitMaskImage:
+                            "radial-gradient(ellipse 92% 92% at 50% 50%, black 72%, transparent 100%)",
+                          maskImage:
+                            "radial-gradient(ellipse 92% 92% at 50% 50%, black 72%, transparent 100%)",
                         }}
                       />
                     ) : null}
